@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f8f7f1" />
-  <meta name="description" content="Raíz Viva, tienda de jardinería orgánica. Macetas, sustratos, semillas, plantas y herramientas para cultivar a tu ritmo." />
-  <title>Raíz Viva | Un jardín para cada espacio</title>
+  <meta name="description" content="Midori, boutique de plantas y jardín. Macetas, sustratos, semillas, plantas y herramientas para cultivar a tu ritmo." />
+  <title>Midori | Boutique de plantas y jardín</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,14 +16,14 @@
   <header class="site-header">
     <div class="header-inner">
       <button class="icon-button menu-trigger" id="menuButton" aria-label="Abrir menú" aria-expanded="false" aria-controls="sideMenu"><span></span><span></span><span></span></button>
-      <a class="brand" href="#inicio" aria-label="Raíz Viva, ir al inicio"><span class="brand-mark">✳</span><span>raíz<span class="brand-light">viva</span><small>JARDINERÍA ORGÁNICA</small></span></a>
+      <a class="brand" href="#inicio" aria-label="Midori, ir al inicio"><span class="brand-mark">✳</span><span>midori<small>BOUTIQUE DE PLANTAS Y JARDÍN</small></span></a>
       <nav class="desktop-nav" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nuestra esencia</a></nav>
       <div class="header-actions"><button class="icon-button search-toggle" id="searchButton" aria-label="Buscar productos">⌕</button><button class="cart-button" id="cartButton" aria-label="Abrir carrito">♧ <span id="cartCount">0</span></button></div>
     </div>
   </header>
   <div class="overlay" id="overlay" hidden></div>
   <aside class="side-menu" id="sideMenu" aria-label="Menú de navegación" aria-hidden="true">
-    <div class="side-top"><span class="side-title">Explorá Raíz Viva</span><button class="close-button" id="menuClose" aria-label="Cerrar menú">×</button></div>
+    <div class="side-top"><span class="side-title">Explorá Midori</span><button class="close-button" id="menuClose" aria-label="Cerrar menú">×</button></div>
     <a href="#inicio" class="side-link">Inicio</a>
     <a href="#catalogo" class="side-link">Catálogo de productos <span>→</span></a>
     <p class="side-label">CATEGORÍAS</p>
@@ -34,7 +34,7 @@
   <div class="search-panel" id="searchPanel" hidden><label for="searchInput">¿Qué estás buscando?</label><div class="search-row"><input id="searchInput" type="search" placeholder="Buscá plantas, macetas, semillas..." /><button id="searchSubmit" aria-label="Buscar">→</button></div></div>
   <main id="inicio">
     <section class="hero" aria-label="Productos destacados">
-      <div class="hero-slide active" data-slide="0"><div class="hero-image hero-main"></div><div class="hero-content"><div class="eyebrow"><span class="eyebrow-line"></span> BIENVENIDOS A RAÍZ VIVA</div><h1>Un jardín para<br /><em>cada espacio.</em></h1><p>Todo lo que necesitás para cultivar vida, calma y belleza, de manera natural.</p><a class="primary-button" href="#catalogo">Explorar productos <span>→</span></a></div></div>
+      <div class="hero-slide active" data-slide="0"><div class="hero-image hero-main"></div><div class="hero-content"><div class="eyebrow"><span class="eyebrow-line"></span> BIENVENIDOS A MIDORI</div><h1>Un jardín para<br /><em>cada espacio.</em></h1><p>Todo lo que necesitás para cultivar vida, calma y belleza, de manera natural.</p><a class="primary-button" href="#catalogo">Explorar productos <span>→</span></a></div></div>
       <div class="hero-slide" data-slide="1"><div class="hero-image hero-second"></div><div class="hero-content"><div class="eyebrow"><span class="eyebrow-line"></span> CULTIVÁ A TU RITMO</div><h1>Pequeñas semillas,<br /><em>grandes comienzos.</em></h1><p>Descubrí semillas y sustratos para darle vida a tus ideas.</p><a class="primary-button" href="#catalogo" data-category="Semillas">Ver semillas <span>→</span></a></div></div>
       <div class="hero-slide" data-slide="2"><div class="hero-image hero-third"></div><div class="hero-content"><div class="eyebrow"><span class="eyebrow-line"></span> NATURALEZA EN CASA</div><h1>Verde que inspira,<br /><em>todos los días.</em></h1><p>Plantas, árboles y macetas para transformar cada rincón.</p><a class="primary-button" href="#catalogo" data-category="Plantas">Ver plantas <span>→</span></a></div></div>
       <div class="hero-controls"><button id="prevSlide" aria-label="Producto anterior">←</button><span id="slideNumber">01</span><span class="progress-line"><span id="progressFill"></span></span><span>03</span><button id="nextSlide" aria-label="Producto siguiente">→</button></div>
@@ -46,7 +46,7 @@
     <section class="story-section" id="nosotros"><div class="story-art"><div class="story-photo"></div><span class="story-stamp">✳<small>CRECER<br />JUNTOS</small></span></div><div class="story-copy"><div class="section-kicker">NUESTRA ESENCIA</div><h2>Más naturaleza.<br /><em>Más vida.</em></h2><p>Creemos que conectar con la tierra transforma la manera de habitar nuestros espacios. Por eso reunimos productos orgánicos y herramientas simples para acompañarte en cada etapa de tu jardín.</p><a href="#catalogo" class="primary-button">Empezá a cultivar <span>→</span></a></div></section>
     <section class="newsletter"><div><span>✳ UN POCO DE VERDE EN TU CORREO</span><h2>Ideas frescas para<br /><em>seguir creciendo.</em></h2></div><form id="newsletterForm"><label for="email">Recibí inspiración y novedades</label><div><input id="email" type="email" required placeholder="Tu correo electrónico" /><button aria-label="Suscribirme">→</button></div><small id="newsletterMessage">Sin spam. Solo cosas que florecen.</small></form></section>
   </main>
-  <footer><div class="footer-main"><div><a class="brand footer-brand" href="#inicio"><span class="brand-mark">✳</span><span>raíz<span class="brand-light">viva</span><small>JARDINERÍA ORGÁNICA</small></span></a><p>Un lugar para cultivar lo que importa.</p></div><div><strong>EXPLORÁ</strong><a href="#catalogo">Catálogo</a><a href="#productos">Productos</a><a href="#nosotros">Nuestra esencia</a></div><div><strong>ENCONTRANOS</strong><span>Tu tienda de jardinería orgánica</span><span>Atención online</span></div></div><div class="footer-bottom"><span>© 2026 Raíz Viva. Hecho para crecer.</span><span>Con amor por la naturaleza ✳</span></div></footer>
+  <footer><div class="footer-main"><div><a class="brand footer-brand" href="#inicio"><span class="brand-mark">✳</span><span>midori<small>BOUTIQUE DE PLANTAS Y JARDÍN</small></span></a><p>Un lugar para cultivar lo que importa.</p></div><div><strong>EXPLORÁ</strong><a href="#catalogo">Catálogo</a><a href="#productos">Productos</a><a href="#nosotros">Nuestra esencia</a></div><div><strong>ENCONTRANOS</strong><span>Tu boutique de plantas y jardín</span><span>Atención online</span></div></div><div class="footer-bottom"><span>© 2026 Midori. Hecho para crecer.</span><span>Con amor por la naturaleza ✳</span></div></footer>
   <aside class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-top"><h2>Tu carrito <span id="cartHeadingCount">(0)</span></h2><button class="close-button" id="cartClose" aria-label="Cerrar carrito">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div><span>Subtotal</span><strong id="cartTotal">$0</strong></div><p>Catálogo de demostración. La compra en línea aún no está habilitada.</p><button id="clearCart" class="primary-button">Vaciar carrito</button></div></aside>
   <script src="script.js"></script>
 </body>

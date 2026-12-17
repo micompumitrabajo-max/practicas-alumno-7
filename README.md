@@ -1,4 +1,4 @@
-# Raíz Viva
+# Midori, boutique de plantas y jardín
 
 Página de demostración para una tienda de jardinería orgánica. Incluye un carrusel, catálogo por categorías, búsqueda y carrito local. Los productos, precios y la suscripción son ejemplos. La compra y el envío de correos todavía no están conectados a servicios reales.
 

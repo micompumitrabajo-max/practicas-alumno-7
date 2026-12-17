@@ -22,7 +22,7 @@ const $ = (selector) => document.querySelector(selector);
 const formatPrice = value => '$' + value.toLocaleString('es-AR');
 let activeCategory = 'Todos';
 let searchTerm = '';
-let cart = JSON.parse(localStorage.getItem('raiz-viva-cart') || '{}');
+let cart = JSON.parse(localStorage.getItem('midori-cart') || localStorage.getItem('raiz-viva-cart') || '{}');
 const categoryGrid = $('#categoryGrid');
 categoryGrid.innerHTML = categories.map(c => `<a class="category-card" href="#productos" data-category="${c.name}"><div class="category-image" style="background-position:${c.position}"></div><div><h3>${c.name}</h3><span>→</span></div></a>`).join('');
 $('#sideCategories').innerHTML = categories.map(c => `<a href="#productos" data-category="${c.name}">${c.name}<span>→</span></a>`).join('');
@@ -34,7 +34,7 @@ function renderProducts(){
   document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===activeCategory));
 }
 function filterCategory(category){activeCategory=category;searchTerm='';$('#searchInput').value='';renderProducts();closeMenu()}
-function saveCart(){localStorage.setItem('raiz-viva-cart',JSON.stringify(cart));renderCart()}
+function saveCart(){localStorage.setItem('midori-cart',JSON.stringify(cart));renderCart()}
 function renderCart(){
  const count=Object.values(cart).reduce((sum,n)=>sum+n,0);
  $('#cartCount').textContent=count;$('#cartHeadingCount').textContent=`(${count})`;
